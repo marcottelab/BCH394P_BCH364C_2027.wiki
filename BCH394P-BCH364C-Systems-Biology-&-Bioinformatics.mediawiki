@@ -1,0 +1,36 @@
+== BCH394P/BCH364C Systems Biology & Bioinformatics ==
+
+'''Course unique #:''' 58580 / 58495<br>
+'''Lectures:'''	Tues/Thurs 9:30 – 11:00 AM	WEL 2.306<br>
+'''Instructor:'''  Edward Marcotte,		marcotte @ utexas.edu<br>
+* '''Office hours:'''  		Mon 4 – 5 PM on the class Zoom channel (available on Canvas)<br>
+'''TA:''' Andy Basalla,		andrew.basalla @ austin.utexas.edu<br>
+* '''TA Office hours:''' 	Wed / Fri 1 - 2 in MBB 3.xxx or by appointment on Zoom<br>
+'''Class Canvas site:'''     https://utexas.instructure.com/courses/1465904
+
+== Lectures & Handouts ==
+'''Jan 12, 2027 - Introduction'''
+Here are some online Python resources that you might find useful:
+* First and foremost, and very, very useful if you're a complete Python newbie:  Eric Matthes's [https://nostarch.com/pythoncrashcourse2e Python Crash Course book]. He made some GREAT, free [https://github.com/ehmatthes/pcc/releases/download/v1.0.0/beginners_python_cheat_sheet_pcc_all.pdf Python command cheat sheets] to support the book.
+* If you have any basic experience at all in other programming languages, Google offered an extremely good, 2-day intro course to Python (albeit Python version 2) that is now [https://www.youtube.com/playlist?list=PLC8825D0450647509 available on Youtube].
+* Khan Academy has archived their older intro videos on Python [https://www.youtube.com/user/khanacademy/search?query=python here] (again, version 2)<br>
+* and, of course, you can always ask chatbots like ChatGPT to explain Python code to you, which can be extremely useful.
+
+== Syllabus & course outline ==
+
+[http://www.marcottelab.org/users/BCH394P_364C_2026/BCH394P-364C_Spring2027_syllabus.pdf Course syllabus]
+
+An introduction to systems biology and bioinformatics, emphasizing quantitative analysis of high-throughput biological data, and covering typical data, data analysis, and computer algorithms. Topics will include introductory probability and statistics, basics of Python programming, protein and nucleic acid sequence analysis, genome sequencing and assembly, proteomics, analysis of large-scale gene expression data, data clustering & classification, biological pattern recognition, gene and protein networks, AI/machine learning, and protein 3D structure prediction/design.<br>
+
+Open to graduate students and upper division undergrads (with permission) in natural sciences and engineering.
+Prerequisites: Basic familiarity with molecular biology, statistics & computing, but realistically, it is expected that students will have extremely varied backgrounds. Undergraduates have additional prerequisites, as listed in the catalog.<br>
+
+''Note that this is not a course on practical sequence analysis or using web-based tools.  Although we will use these, the focus of the course will be on learning the underlying algorithms, exploratory data analyses, and their applications, esp. in high-throughput biology. By the end of the course, students will know the fundamentals of important algorithms in bioinformatics and systems biology, will be able to design and implement computational studies in biology, and will have performed an element of original computational biology research.''<br>
+
+Most of the lectures will be from research articles and slides posted online, with some material from the...<br>
+'''Optional text (for sequence analysis):''' [http://www.amazon.com/exec/obidos/ASIN/0521629713/qid=999041246/sr=1-1/ref=sc_b_1/002-0505297-3336044 ''Biological sequence analysis''], by R. Durbin, S. Eddy, A. Krogh, G. Mitchison (Cambridge University Press),
+
+For biologists rusty on their stats, [http://www.amazon.com/Cartoon-Guide-Statistics-Larry-Gonick/dp/0062731025/ref=sr_1_1?s=books&ie=UTF8&qid=1295395775&sr=1-1 ''The Cartoon Guide to Statistics''] (Gonick/Smith) is very good. A reasonable online resource for beginners is [http://www.refsmmat.com/statistics/index.html Statistics Done Wrong]. A truly excellent stats book with a free download is [https://www.statlearning.com/ ''An Introduction to Statistical Learning''], by James, Witten, Hastie, Tibshirani, and Taylor, and is accompanied by many supporting Python examples and applications.<br>
+
+Two other online probability & stats references: [http://www-users.york.ac.uk/~mb55/pubs/pbstnote.htm #1], [https://seeing-theory.brown.edu/index.html #2 (which has some lovely visualizations)]<br>
+
